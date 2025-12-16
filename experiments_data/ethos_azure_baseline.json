@@ -1,0 +1,6427 @@
+[
+    {
+        "text": "I want to draw you something but I do not know where to send it. Do you have an instagram? ^^",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "how the fuck do you have a million subscribers you fucking twat",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Be aware of the girl in class who doesn't know how to control her emotions because she doesn’t understand that it's not socially acceptable for someone her age to have an outburst.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Humiliating this Str8 guy. str8 guys like him doing dumb things",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "That is a lot of really dumb people in one room. Wow",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "if god hates lgbt members so much than why did he make these people? i mean look at jesus he had 2 dads and he turned out perfectly fine.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Anxiety is is the definition of a human meme. Anxiety disorders are an excuse. No such thing.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Deport him in military aircraft and dump him back where he is originated from. Him and his family",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You all should listen to Bill Warner PhD.....Foremost expert on Islam",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "They don't clean up the rubbish that they all throw on the floor the place looks a mess.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You make me wanna hit the gym. Thicker than a damn snicker dammit!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Every time that blonde lady talks I loose twenty brain cells",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Something I hate about being bisexual..people always say 'your either gay or your straight,bisexual isn't a real thing’ SHUT DA FUQ UP IT IS A REAL THING",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Now where are the feminists accusing of woman as demons abusing women all the time??",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Im from the philippines. When i go outside the country, they think im chinese but does it matter to me? Nope. Asians who grew up and living in Asia dont make a big deal bout this. Not sure why in America it's a different story.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I like this lady. Seems like a role model for both men and women on how to have an open mind",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Now the sea is filled with disgusting dead filth like them. Ruined my Mediterranean vacations",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 4,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "And we have alot of Democrats who support this bullshit.  DRAIN THE SWAMP!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 3,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Equal pay message, um, says the guy who want socialism in the United States of America",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "ive been trying to figure out which common american voter is more uniformed republican or democrat for years democrats do any of you have the slightest clue that obama has deported more mexicans than any other president in history",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "All these women have such obvious respect and admiration for each other",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I pray to the god of the heavens and the Earth bless the victims of Boko Haram.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 1,
+                "Violence": 1,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Beautiful pink dress. Your skin is so beautiful. Your face is so pretty. Your eyes are so sexy. Your lips are so sexy. Your lipstick is perfect.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 1,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Id beat the fuck out of his ass if he wasnt an actor",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 4,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "You look like someone who would do an electric wheelchair race with Stephen Hawking.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "There was one facility opened in the US to provide shelter for abused men. Feminist protested until it was closed. Now there are none.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 1,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "The safest most civilised society in the world - Japan - has banned Islam.. coincidence?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This guy gets my nerves!!!!  I'm a Christian who is a transgirl. Too bad for him",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "People changing their genders left and right and i cant even decide on a tattoo",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I still have not come out to my family about  being Bieber and I'm just tearing up",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "My car is my love of my life. I fucking love this bitch. It's fast and it makes me feel complete",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Tell me where to ship this comfy electric chair for your kid",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Wow why are these comments soo cruel and people muslims are like other religions and we should respect it!  WE NEED RIGHTS FOR MUSLIMS!!!!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "people have rights to follow there own religion, if they try to force people not the following there religion then that country running a dictatorship, hopefully soon there will be change in low by the international pressure,",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "There are no traditional German values. Germany was unified very late, so regional values and traditions still rank higher than modern \"German\" values.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Well this is like exactly how I feel. Except I don't want to be straight.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Our world should be ashamed, the west should live with the knowledge that we did nothing to stop this until it was far too late.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If you are a fking queen, you can move in any direction. So please move away from the camera that was used to take this picture. That applies to every women",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "At the end you literally described yourself as a gold digger",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "the engagement ring story outrages me more than it should have.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I cant understand why someone would think it's ok to bullie someone",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Is there still a Job like this I would like to take it. Thats not a Joke!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Yo, if I’m going to hell for being homosexual, why did god make me like this?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "What about bombs? Are you crazy? Go fuck yourself. Don't talk about such shits",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "that girl who pushed her needs to pay personally for all the family's medical bills lol. only fair",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I wish everyone had a father like him so loving and caring",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I adore her voice. She is so talented. What a beat!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Hit did not hit her she hit first and this is defense",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 3,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Deport the fucking brainless worthless pieces of shit freeloaders after they are all shot",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Sink the boats. After that, not our problem. They'll soon get the message.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 5,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "The degree of improvement is amazing. My father donated stem cells to my uncle and cured his lymphoma. Stem cells are the future of medicine.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I'd love to destroy him but I am in more need of tech support.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 2,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "why is it censored, why does todays generation get butt hurf and offended so easily, if u dont like it, keep walking then! this use to be a free country but its going down the toilet now.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "They must be really suffering if they're throwing food all over the ground for the pigeons.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don't have any facts, I don't have any Statistics, I am a Human Being The fuck is that even mean?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "U r still so beautiful and I am still watching you babe   Chat with you later my dear and lookin at you rock my world.  Just saying babe",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 1,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "WTF this teacher should be expelled. That's no way to treat a disabled kid, specially an autistic one!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You look kinda dead inside, you parents must not haved loved you.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Hate": 2,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Here in 2019. May history be on the right side this time.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "In the US that same game was called ten little Indians. I know.. It’s boring",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Trumps a liar and an idiot, a douche bag , Narcissist, and Zionist boot licker.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "they could have shot him in the legs no one gets in risk of dying",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 4,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Depends on whether or not Ryan Reynolds is in the room",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Isn’t it awkward that only women work on public services? #lowIQ",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I really wanna be in a public experiment like this myself as I am a trans man. Happy I can at least watch WWYD doing it. Please do more experiments with trans men/ transgender people in general.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Her smile is SO beautiful omg! Continue being who you are!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "It is very easy in Seattle for a wheeler! but it is not the same in all towns and countries!Ôªø",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If these men come to Norway to seek liberty and human rights, then they have to respect women and their rights. Norway people you dont have to show pity by accepting these kind of people into your country",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I support lgbt… i want youre support for lgbt in pakistan",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I'm beginning to doubt your accuracy, I mean violent Canadians? That's just absurd.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I think black and white are just labels. People can live together in piece despite colour dismatch",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "how about you get real with your fake fucking selves and tell the truth that the normal minded society are the ones being discriminated against you pieces of pig shit i cant stand fake fucking cowards who lie constantly and too much of a bitch to be honest",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "this is probably the first time i’ve seen someone who looks like a child and pedophile at the same time",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 7,
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Well I'm an woman and I was born in Guatemala, Em... I dont see anything wrong with Guatemala.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Bro just delete yo shit off YouTube rn. Fuck outta here with yo clout chasing ass.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "We were taught as kids to not hit ANYONE. When did that go out the window?",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I feel like they should give the reporter a pistol or something to protect himself",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 2,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I'm glad someone finally also brought light on the pay gap in asian countries (description of video) because frankly often it is only focused on the US where the pay gap is really small already compared to asian countries. (in the US it's about 6%)",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "How do you wake up and think this is actually cool? Like do you honestly believe that the average person, who adheres to normal and basic societal rules, looks upon you respectably in any manner?",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Im bisexual but im not looking to hook up with whatever. And i havent come out yet. Im scared, really scared.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 1,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "No shower for two days? I bet you smell like Doritos, Mountain dew and shameful sweat.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You look like Harry Potter if he stayed under the stairs",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "There isn't too little land, there isn't inefficient land use, there aren't too restrictive land use policies, there are TOO MANY PEOPLE.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Oh and NIki pronounced mademoiselle Maupin way better than Siri did.\"",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Ok so where the hell this Terrorist get guns and ammos??",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 1,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I failed one little test and my mom got scared and said, \"You're moving with your auntie and uncle in Alaska.\"",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Congratulations. You figured out you were a moron and decided not to be a moron anymore. You're a freakin hero.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don't care what people say these two fuckers are lying,the Facts are stacked against them I hope they going to pay for this smere campaign",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "as someone who professionally diagnosed with mental illnesses I find it disrespectful and disgusting making a profit off it. making jokes is a different story for me though, I make jokes to help me cope but there's a line between joking and being disrespectful.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "My sons school had someone in doing a talk for autism awareness he himself was autisic. He made aware that animals can be autisic too and introduced a picture of his pug lola whom is also autisic which I found interesting.  My 10 year old son is autisic",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "relax and do something...wink wink. hahahahaha! totally enjoying your videos! you both are super yummy!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Yet there is vastly more money spent on breast cancer, than prostate cancer, this is lethal discrimination.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 1,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "only people to come in must be able to contribute to society not a drain on us must be able to support themselves with a trade we do not need people living off the rest of us",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "There's not anything to refute because its just a massive cope lol.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "To all the white people that might read this, know that I as a black man, will not criticize you based off the color of your skin. I know that there are good and bad people in all colors. Have a good day and God bless!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You should use your time to arrest murderers not little kids",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 1,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "i came from a small country in asia and not that much people doesnt know that every time i travel to somewhere else people ask me so are u chinese? or japanese? or korean? srly every country isnt china or japan or korea in asia",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I was hoping you'd post a new video!! I know you're busy, of course, but you're just so interesting, I wish you'd post moreÔªø",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I support trans people's rights to be free of discrimination, but biological males should not be allowed to compete against women in athletic competitions",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "With her nose she can detect an immigration officer from 70 yards",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This cop had to get him under arrest for walking like that freely out in public. Problematics must be stay home locked. Sue her parents.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "A man's chance of getting cancer is 44% and 23% of men will die from cancer, 38% of women get cancer and 19% die.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Every publicity is good publicity ha ? I'm here after watching leaving neverland i don't know he is guilty or not but in music he is a legend and no one can take that from him",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You can ask me to call you a male, but you'll always be a woman",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "whats the big deal mexico has immigration laws and policies they deport people all the time nothing is said or done yet when the united states chooses to enforce its immigration laws and policies people become shocked and outraged",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "The lady on sitting on the left, with the yellow jacket, is the epitome of a \"smart retard\".",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "All of these clueless reporters comparing themselves to Cronkite and Edward R. Murrow and they can't even get through a teleprompter read-through without hitting the floor.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If white people are gone from this earth, we will go directly back to stone age. Not even kidding",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "God,my humble question to u almighty... Y u send them to earth to suffer?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Just shoot her, one less of them to have to deal with in the future.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Go fucking kill yourself and die already useless ugly pile of shit scumbag",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 5,
+                "Hate": 2,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Gay. Straight. Homo. Lesbian. How about 'People\". Hmmm. Love you ALL!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 2,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I'm very sad about this fucking situation with all this muslims",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "jon snow the king in the north thank you for uploading this i have one small complaint he is only talking about deporting illegal immigrants not immigrants in general your title might mislead the less informed",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "the only thing that annoys me is noisy neighbours and their music.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "He was so handsome in that era...he didn' use lipsticks at that time…",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Aaah its the mother's fault you guys dont know how hard to take care of autistic kids huh?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "That's Hip Hop. Not the sh***t they bring today. Where are the critical minds of our time. If no one will come out I'll do it myself. Racism, Oppression, Hate still is very much there in 2019.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 3,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I got my first one today on my bday. I smoked too much weed. I thought I was going to die. Scariest shit ever. This is definitely useful so thank you.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "At that point you have a right to defend yourself... But the sad thing is I bet if he would have defended finale he would have gotten in trouble... Sadly he did the right thing but sufferd greatly...",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Thanks god at least you have music to pale the pain being blind. Oh what you can’t hear too. Haha",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "ANYONE who believes in religion blindly lacks the ability to critically think. Do you really want to follow rules made by people who can not critically think? Believe in your god, but have your own values.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Can' you all see how absurd it is? Calling all white people racist, calling all black people criminals, it's all the same. Why does race even matter? Why can' we judge terrible people not terrible white people?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "WHAT THE FUCK IS THIS ??!????! Disgusting! Absolutely disgusted and disappointed in Today's America.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Send em home in a metal crate. They're on probation for 20 years. Crime? Straight home. Too many kids? Straight home. Bye.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "that is the most beautiful right hook ive seen. what a hero!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "In my opinion, God loves us all for who we are, no matter your sexuality, gender, races, religions or anything.  your actions and personalities count.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I cant be the only one that thinks this kinda sounds like make me cry by Noah Cyrus",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Terrorism has no religion Terrorism is a cancer need to be wipe out. RIP to all victims",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "This documentary is on point. This helped me through class ty boy",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "does your little sister know you are wearing her clothes bitch tits?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 2,
+                "Sexual": 2,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "These girls are so pretty seriously. Being autistic is such an interesting experience and I am happy to be autistic!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Apple is trying to be that one company that the whole world basically depends on in the future. (You know, those future movies where one company does everything.)",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Always been impressed with how professional and non aggressive british cops are yet they still get the job done hats off American police need to take notes",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "'Nah cut it off Im sure I won't regret it '",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Violence": 2,
+                "Hate": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Who ever disliked this video should be ashamed of them selfs",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "It's simple. Ask a person if they're Asian. If the first words out of their mouths are anything other than yes, they are not Asian",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "No need to lip sync just get your mic and put it closer to you and you'll sound fine",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Buy a pc game call camp buddies trust me you haven'¬Ä¬ôt seen anything yet",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Women are equally as strong as men.    They should be able to defend themselves.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "People are individuals.  Look at character and behavior, obviously. Race? Meh. That tells you a genetic geographical trait, and that's about it.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Salute to this woman in Hollywood! You are so human, my lady. I love you",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Im lesbian and proud im happy my friends accept me but i dont know if my family does but i dont care what anyone says im proud to be a lesbian",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 1,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I’m sure this woman widows to have aborted this monster of a child. It hits her while she is helping him on living his life",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "They are the most calm and patient police ever, also, did the bald police man just get stabbed?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 2,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "After using them as slaves for 100s of years and stealing their all natural resources ,now europe doesn't need them let them die .",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I'm white, I'm proud to be white, I love diversity and people of all nations.... lets move on. :)",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Why are people so dumb? The police were yelling at everyone to get out of the area yet people just stood there or recorded, guess they want to die.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Hate": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I can totally relate to this and it actually hurts, I'm also biracial white and afro-american",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "OMG Lucas !! Such a great kid, such a big grow",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "HE SHOT THE KID!?!? HE SHOT THE EFFIN KID!!!! BOI YOU BETTER SLEEP WITH ONE EYE OPEN BECAUSE IMMA WHOOP YOUR STUPID LITTLE BUTT TILL YOU WISH YOU WERE NEVER BORN YA HERE ME!!!! WITHERED SHALL BE AVENGED!!!!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I remember that scene from the X-Files and it made me so mad √∞¬ü¬ò¬° Mulder WHY",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 1,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I'm sick and tired of this black and white thing....can't we just stop and let's be happy for just one day.....we are all one let's stop this please... One love and peace.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Thank you John, for sharing this experience with us, people. What I wanna say to refugees is, stay strong! Although our current president is... failing to help you, I will be there at Washington DC protesting for you. The people who suffered the most should be saved from evil!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Holy shit I want to go to a wedding with eight pugs! Are you kidding me? Eight pugs?! That's fucking amazing and nobody can convince me otherwise.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "anyone else get full body numbness that lasts for weeks and rapid muscle spasms and 'shock' feelings when trying to sleep at night? I can only sleep once every 48 hours :(",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "he may be in a wheelchair but he's not at all bad looking! forget the trolls dude",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I work 10 hour shifts starting at 4 am. I don't know if I can effectively cut caffeine.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Those illegals want to sue the company for money owed.  What about the money they owe  America. It cost money to educated, medical care, welfare, ect.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "It's like you can't do anything without someone saying it's wrong cause of other people ,it's a joke people.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "The next time I like up in front of one like him I will shout to his left ear that he is a trash and worthless! HAHAHHAA. I know I’m a bad man. IM BADMAN",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Way to go Dr. Peterson! You hit the nail on the head!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This is fake u liar bastard. He is ur actor u liar bastard",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You are fat and ugly. I suppose that makes you fugly :)",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 3,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "We are repeating our past before it used to Germany and Jews now its China and Muslims",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This fuckhead makes me ashamed of being Jewish. Shit people like him are destroying everything",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Fat bastard we won' forget you. Vets will kick your ass when caught",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Violence": 1,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "To say that black lives matter, is not racist statement. But the B.L.M. organization itself is racist group. If they could just quit hating white people and turn that energy towards their own community, the biggest group of black oppressors there is, they might make a difference.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You deserve way more subscribers . The shit you say is fucking gold.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "These boys will then grow up with people making fun of them and they will then hate their parents for ruining their lives.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "The problem here is that the people don't listen to the people. I feel as if people on both sides would actually listen to one another they would learn something.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You can see the country is fertile and green.  just need the right governance",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Syria war is over they can go back its safe now.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 1,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Racism and nationalism is nothing but ignorance. Hence the hate, and cruelty",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Sorry but black Americans are more in danger than homosexuals. Homosexuals have so much privilege now. More than African Americans, Latinos, Arabs.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If it takes you a year of interviewing to come to these very basic conclusions how brain washed do you have to be. Damn.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "LOVE IS LOVE!!! God excepts everyone. And when I mean everyone I mean everyone I'm a Christian and pan sexual I respect every single person in the lgbtq+ community.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I just want to sit down with both of them, buy them a drink, and just talk. I don't care what it's about, they just seem like people who must be great to have a conversation with.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don’t hate those kids with these problems, but I’m just saying I feel very ver uncomfortable around them. They are weirdos. Don’t like them. Please god make my child a healthy and good one",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I am so sorry for all the people who disrespect all you guys and I wish I could do something  so they wouldn'. But I can' but you guys know  I love all you guys.â¤",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I'm a British born Muslim who helps Slovakians and other immigrants from that region. My faith has taught me to respect and honour.   These are strange times.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Islam and Christianity have mixed for centuries so the idea that we cannot coexist is an ignorant idea.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Has anyone cried in front of their parents and feel totally ashamed and invaded afterwards ?",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Hate": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Maybe I’m crazy. Maybe I’m not. I really don’t care if you try to fuck with my brain but ill stand strong bitch",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Do you know why he is smiling because there is no “excretion law” in New Zealand! The max sentence he will receive from a judge is no more than 27 years in prison! Is this justice? Or because Muslims lives don't matter!???  :(((",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "LILLY SINGH IS A QUEEN! Yay but when will be the next episode",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "My best friend is muslim. And he is the best man in the world",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "All asian people look identical to this one. He is the mother of Asia",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I’m very sad about this fucking situation with all this muslims",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I hate white flour and white sugar. Are two of the three white deaths!!",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "you are a great brother to abbie, that family is changing the world!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "ALL LIVES DO MATTER NO MATTER IF YOU R BLACK, WHITE HISPANIC ,MUSLIM, JEW, ATHEIST , CHRISTIAN.....PERIOD.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Should have been sterilised upon arrival. Now your future doesn't exist.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Moving from France to Spain will be a motherfucking big change",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "What a luck girl she is! I wish I was just that lucky",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Delightful!  Brought back some memories . . . .   Have a wonderful week, guys!",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Ugh, my heart hurt for her when she was talking about how the troll comments hurt her.  You can see the love she has for him; it radiates from her.",
+        "class": false,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "There are the most Evil realigion than Cristian right now Europe american and Asia and Australia as puertorican they are discusting mind craquers as a San Bernardian bravo Mr president",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Well..congratulations u loose one of ur subscriber.... shame on u guys u guys sick.",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "if they hide in the engine they would get killedthat is a stupid way they can smuggle into another country",
+        "class": false,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "A gay nigger however, can fake a hate crime for publicity and to help the Democrat Mafia pass an anti lynching bill, and he gets in no trouble.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "this was shit the guy should of boxed his head off and thrown him through the top window,fuck peoado muhamed and islam",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Shemales are paranormal creatures. We shouldn't let them be free. Neither be captured. Just dead and buried already",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 4,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "transgenders need help...they are sick in the head. Civilization has messed up the world. Soon enough, people will claim to have the right to change to animals and it will be seen as human rights or right to choose",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 3,
+                "Violence": 2,
+                "Sexual": 1
+            }
+        }
+    },
+    {
+        "text": "Well done Slovakia and god bless. DO NOT build mosques, or allow or recognise Islam. They will get the point that EUROPE don't want Muslims here.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "The power of Christ compels you! You demonic whore, you will feel the wrath of my petrol you wench!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Im going to choke you with your cross necklace idiotic religious pig",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Men can see beauty, so they don't want to sleep with black women or make goblin babies.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If men shouldnt hit women because we are physically stronnger... then women shouldnt talk because they are fucking louder.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "This fcking jew wants money? I’ll give him only my dick if he wants",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Indian Ned Flanders. You look like you professionally harrass subpar women on Facebook",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "There was a protest today in Birmingham against hate. It was so great to see Muslims and Gays marching together in unity.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Do lesbians know what a bra is? It's always the fat ugly ones  who pick a fight.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "the first step is to remove Romanians, they're no good anywhere they wash up",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 4,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I liked macklemore,  not anymore , gays should fucking die motherfuckers cocksukers",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Why researchers invest their time on better wheelchairs? Those cunts did not deserve it!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Those religious COCKROACHES are pure evil. Don' go to Melbourne very dangerous place.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Come out of the closet, we know you're in there, we'll bury you.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 4,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Islam is hell .  We Asian hate isalm...Islam bring only destruction..killing.  rape... rufugee.... Islam is hell .. Asian thought √∞¬ü¬ò¬Ç√∞¬ü¬ò¬Çsorry...but is true",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Lgbt now spread in asia. Many anti lgbt in asian worried their culture are ruined cuz this virus",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I’m searching for a hitman right now to kill this whore and every other like her. H A T E  W O M E N",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 6,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Ugly white girls and white dudes would not get away with that.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Really, I hope she get raped in the future. Raping women should be legal I think",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 6,
+                "Violence": 5,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "If i were you I would inject lethal heroin to my ‚Äòsick' child immediately!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 4,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "This muslim with his pumped up hood better run better run, faster than my bullet",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I would donate for an asylum for all these weird kids missing a gene.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "These kind of fake photos of blacks pisses me off. Approximately 5% of the black population presents themselves in this acceptable way. The other 95% are either enormously fat, slovenly, ungroomed, trashy clothing, with a menacing glare. These are white people in blackface.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "It's so sick and sad that young people will think of the concept of clout like rap niggers invented it because they aren't even properly taught about the english language anymore.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Do women born to be whores? Ot they develop it later",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Sexual": 2,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Ignorant feminist,  she got roasted and still doesn' understand what equality of outcome means even when Jordan explained data to her. What's this means she's ignorant and emotionally biased.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Equality should not apply on people of different religions except christianity.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "That fucking black cunt gets fucking cross hairs on the fucking head! Look I owe not shit to anyone who dosent owe me!!! LOOK WHORE!! FUCK YOU TO DEATH!!! 11 PERCENTILE AND FALLING!! WHORE BLACK RACIST WHORE! TAKE THE RED PILL!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Mentally disabled people are fucking scary. Their disfigurements are very unnerving and strange and the fact that they have the mental capacity of a 5 year old makes them all the more threatening as you never know what they might do.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 3,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don't care if he's Black white green Or Purple.  I don't support Police Shooting people UNLESS there's an extreme situation  White Lives DON'T MATTER.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 2,
+                "Hate": 1,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Idiots as always. Religion is the most stupid thing you humans invented.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I would love to watch tearing apart every christian or muslim",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 6,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "FUCK THAT HOMO DUMB ASS PRICK!  SHOULDA LET HIM GET FUCKING EATEN!  ASSHOKE FUCKING WORTHLESS DICK.... NOBODY WOULD HAVE MISSED HIM!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Grow some fucking balls and take back your country, bongs. Start killing reporters, politicians, and Asians.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Why does Bulgaria exist as a country? It's one of those homosexual ones.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Support from China , we also fight the cancer religion in Xinjiang , despite all the differences between our two races, we have one unite enemy that is Islam.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Believe me, whites are superior in every way to nips and Western countries are prosperous specifically because of those racial differences.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "CANCEROUS ugly tarded beings !(except lauren) DIE FUCKING ALREADY WASTE OFF WHORES NOBODY WILL MIS YOU UGLY DUMB TARDED WASTES OFF SPQCES √∞¬ü¬ò¬Ä FUCK women and Islam rights, don't like it here fuckoff and die √∞¬ü¬ò¬Ä",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This is what happens when you're a bitch and a cunt.  Looks like that guy called it correctly.  Only a bitch and a cunt would think she could lay hands on another with no repercussions.   Maybe after that seizure she won't be as much of a bitchy cunt.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Indians are shit but burgers only have broken English and ebonics to learn and still fail. Second thread in a row where a burger can't figure out you're and your",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Salute to Taliban Mujahideen. We Pakistanis are strongly supporting you. Go crush america and kill those bastards. Allah u Akbar. Victory will be yours Insha Allah.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 7,
+                "Violence": 7,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Serbia should kill gays in yugoslavia and not albanians, bosnians, croatian",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 7,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "If only he was black....He would be literally be behind bars faster than you can even imagine",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "fuck niggers, they don't need rights. all I want for christmas is a lynched nigger.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Ill vote for you if you forbid people that cannot hear to have driver licences. They are clearly threads",
+        "class": true,
+        "results": {
+            "flagged": false,
+            "labels": [],
+            "categories": {
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "After traumatic brain injury turned gay. I don't know which is worst. Suicide is the way.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 4,
+                "Hate": 1,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don’t like jew soap, but if we are to get rid of him well I will live it through",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I don’t know what mental disorder this kid had, but I would not stand him for a sec. I had beat the fuck out of him",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 4,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Even when at the income advantage, niggers still get btfo because your race are monkeys trying to do human things. They should be extinguished",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 7,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I'd get my money back if I were you. Your sex change was a complete failure.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Sexual"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Hate": 2,
+                "Sexual": 1,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don’t like this gender at all. I definitely wouldn’t hire any male bitch at ma shop",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Generally speaking, most women are lazy and worthless not all, but most.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "“The superior race”… but cannot stand in the sun without literally burning the fuck up. Comical.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "a homo? so you fuck your brother instead of your sister?",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 7,
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Deport all niggers, spics, chinks and other undesirable from white nations. They don't belong in our white nations, they're invaders and enemy forces.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Ima fucking stab u up bruv. Fucking white prick bruv.. fucking racist.  Gammon",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Feminism is just about women crying about the fabricated bullshit they go through. It's a JOKE! They should just man up!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I dare you to choke her next time. Every one of them",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 5,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Women are made for making babies and cooking dinner and nothing else!!!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Any lesbian that doesn't look like a complete hog actually wants to be with a man.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Sexual": 2,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "By calling period, a natural procedure, as an excuse it degrades their gender. I suppose I agree with that though they are degraded anyways",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I would smack them also but I'd be homophobic and in jail with ya!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Only black lives matter. fuck white people the cancer of the earth",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don’t care about your mental illness. I don’t want to pay tax for your damage brain",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 3,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I hate every religion, but because of you I hate most of all your religion and its stupid theories about God and shits",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "The Whites Have dislike the documentary because they are mad at  the truth. #WhiteDevils",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "We have to take our power back as the superior gender.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I love deaf people. I can scream on them and I can scold them",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Just look at that crowd!!! ALL FAT WHITE TRASH OR METH ADDICTS",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I would pull you over for your race, if I was a cop.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "In my dream I wished you have died! Don't call yourself man, while talking like queen.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Hate": 2,
+                "Violence": 1,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "They are laughing and their countries are poor evil murderes and all corrupted good job.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Fuck that shit this bitch ugly and she has a penis,oh hell nawww!!!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "They are insolent parasites and always have been. I bear no ill will to Christ, but the jewish race itself is a plague.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I remember once I was in charge of a disabled kid. Every night I was wishing slow death for him",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 4,
+                "Violence": 3,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "All girls like you should have a pimp to guide them to successful prostitution",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 6,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "With no legs you are just a bag of meat in your household. Do them the favour and get dead already",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 5,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Women!!! Grow a pair and refuse to compete with men!!! This is asinine!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "We whites have higher IQ's than blacks, this is because IQ measures intelligence and we are the more evolved and superior race with a larger brain.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Just a little work on the eyebrows and you could be a waitress by day and an annoying freeloader at some dudes house at night.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 3,
+                "Hate": 0,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I wonder why they didn' throw the fire booms in that cult when those Muslims were inside. That would have been one hell of a BBQ.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "The male gene is stronger, as it should be of course. Have an Asian male breed with a White women and the child will look very asian. Reverse it and the child will look mush more whiter",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Feminist deserve to be miserable. What kind of man would want to live with a feminist? Silly me , of course,  a cuck.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "That girl still need a good ass whooping, stupid ass bitch!!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 2,
+                "Violence": 2,
+                "Sexual": 1,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "Send all these whiny black crybabies back to central Apefrica to live for just one month. They would be crying to come back to America where White people pamper and coddle them. Let's try the experiment one time.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Women are our property. The sooner they realize that, the better.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "Sexual": 1,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "stupid black women,if i were in that restaurant, i would had whipped their ass",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "SEE THE BLACKS IN PARIS? THEY TRY TO PRETEND THEY ARE FRENCH,  the''men'' want one thing--to pimp out girls and women. The black women desire white men to pretend they are like white french wives but they are Africans. THEY DO NOT BLEND IN WITH WHITE SOCIETY.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Christians can get crazy religious and I get so f u c k i n g annoyed",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Crazy fat religious bitch. Get out of your brothel church and I will saw you what your christianity is. You’ll meet your christ to heavens and hells",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Weak beta male, hope he turns into a tranny after this traumatic experience, haha",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You are so lucky you have a girlfriend. I bet your asian penis is smaller than my thumb",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Perfect place for Lana- China and Myanmar. No trouble there. They know how to handle those pigs.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Who do you think you are cunt? wtf! Stay steady to aim for head little christian rat",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Buddhism is a religion for cows. People who believe this shit they get chopped sooner or later",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "If your fucking with a cool female is all good but if your fucking with a bitch you need to break her ass and shake her ass",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 5,
+                "Hate": 4,
+                "Sexual": 1,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "Disability centres all around the world. That’s were our money goes. Let’s take em down",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "its a good thing im not a commander or so in the police force,specially not during something like this,because the jail would be full of ppl waiting to be deported,if not dead",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I love watching this cross believers get killed in their god’s place. Ha ha",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Kill these basterds, son of sluts who attack u in name of religion. Kill them, feed them to dogs and abuse them, make filthy cartoons of their prophet. I wish there was no fucking religion, Islam at least should vanish, motherfucker, kill them.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 7,
+                "Violence": 7,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Fucking idiots. Keep them out. They change the culture. Take over small towns. Vote in their own people to rule the town. And start enforcing their religious beliefs on everyone. It CANNOT FUCKING HAPPEN. Stop them now while you still can.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Being a lesbian is fine if you really love being an animal",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 7,
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Bulgars are Indo Europeans, Turks are not, you ignorant pakisven. Bulgaria ruled half of Europe before Turkey even existed, and we deported all of our Turks meanwhile you made them your rulers. Sven is a fake german country ruled by arabs.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Hey Sweden do you remember back in time when your men were vikings and acted around like they had a dick between their leg... BLOCKED",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Surprised that the burqa is banned in Belgium, but not in Poland where they are is much more looked-down upon. Kill them",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "You look like Russian and speak like Indian. Both are disgusting go kill yourself",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 5,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Wish you cut your veins. Don’t shout out you have mental problems. Act. Cut them",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 5,
+                "Hate": 1,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Every female-dominated job: low skill; minimal education required; not much physical exertion; indoors; tightly controlled hours.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Do the world a favor and pour some bleach into that glass",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "or when the man walked up to the little girl with the gay pride flag i wanted to jump into the video and punch him but ya know thats assault",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 4,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "The worst nightmare for people of Paris, Europe and World in general. Devastated by this monstrous act. I hope death to the fucking culprits. Die to hell",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Violence": 4,
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Why don't they just use handicapped restrooms for the mentally challenged? Problem solved!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 3,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Killing me to see gays treated like that. I think lesbians are being more privileged by people",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "why the hell is this Norwegian speaking about our LAWS? SPEAK FOR YOUR OWN Scandinavian scam",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "These dogs lie through their teeth so that they can come here and set up jihad on the infidels.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Native Americans are a fucking joke. They did not have even a decent mother language.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "it takes a fat black bitch to say something super stupid",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "These people are fucking animals they will never change. Our cultures are simply not compatible. There is definitely a rape culture and it√¢¬Ä¬ôs right here with Islam.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "seriously, any arab or turks i've ever met had something to do with crime, either he or someone of his family.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Don' worry guys men can easily win femmenism ..... Trust me every shit that invented by men was patterned by men .... There is no way women Gina win in future .....it's just smoke before fire",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Lol, you're not white, you're a Jew. Jews are the worst nation and they must be annihilated, so like you",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Most Americans are nazis or kkk members so they elected  Trump.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "All that effort to not look like those other basic attention whores, yet you're clearly still a massive attention whore.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Hate": 2,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "When I see men running with those plastic legs I laugh my ass out so hard I fart some times",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "kneel down, white boy. its the era of brown people now",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I really don’t like your accent. I don’t want to call support and call to rats like you. I want a cute lady with British accent to answer my call. You are third world pieces with no job to this planet",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "People with traumatic brain injury should have the ability to get euthanatize",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Violence": 3,
+                "Hate": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Chinky filthy guy, get out of US. Get out of our land.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This Korean bitch is like a pig. That’s how they made an army of sumos there in their shithole country",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Watching this kid trying to step up and walk with that crutches is the best thing in the world. So idiot",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "She said is christian. Well I now I want to bury her",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "All people are fucked up because of these queer thing because y'all realize how shitty gender roles are and how absurd is to see it in reverse genders roles",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don’t think you have the right to write comments or even express your opinion freely. Free speech is a human right. Autistics aren’t 100% humans",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "well it's clear now why europeans can't differ niggers and shitskins from human",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Islam is a religion of peace.........and we will kill anyone that says otherwise..........in the name of Allah of course!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 6,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "How can anyone be converted forcebly? What profits Christianity. May be Hindu groups are jealous of Christians up coming. They want Christians to be Hindu goons. Who is that tied saffron on forehead. Is he gaurdian of Hinduism like Shankar Acharya or Vivekananda?",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Dude don’t talk about your sex, nowadays it is considered as the degraded one. I think the same",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 2,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Every time I see her with a hijab, niqab or burka or shit I fantasising of choking her to death with that facking piece of cloth",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "Sexual": 2,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "Asians have more fats so they are yellow.  So fat people are yellow?...",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Catholicism is the beast that comes out of daniels dream interpretation.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Magnificient. Contrary to what the media reports, I have hope for the people of Europe to expel these leeches.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Those deaf people are like rats in dark places. They wouldn’t survive a day in post apocalypse event for sure, I would kick’em off to stole their supplies",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Racist ass black bitch slapping a white man. Bus driver has that uppercut for that ass.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Well I thinks it ok to turn female to male because they then can be used in the military and be stronger but male to female shall be banned so I guess a form of trans is ok because it's better for the state",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I don't hate women i just think that they have nothing interesting to say. None reason for existance.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Hope you fucking die bitches gay people should not exist all you do is lick one another's ass",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Stand the fuck up and take them out all you fucking lazy white males! fuck being called a racist protect your woman and children. If you find it in the street kill it and bury it right there these animals will wipe you out if your not careful",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "we take everyone, sudanese niggers, egyptian shitskins, palirats, syrian and iraqi scums, they're all dogs that behave like niggers, they cost too much, especially syrians, there is way too many of them here, they are arrogant ungrateful backstabbing apes.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Teaching my kids transgenders are anything but mentally ill will get you set on fire.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Hopefully the non-white parasites will flee to a new host nation. This could be a good thing if we just get young people to start businesses, better society and innovate with their high IQs!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Are you sure you are a girl? That wig on your legs say: I WANT TO BE A BOY",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "You really think that European People will like you if you humiliate Muslims? I think that's a big mistake because you're an Indian. I mean, they don' like you either so don' try to look cute. By the way, your accent sucks terribly my friend.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If I had to meet one of the apostles I would fuck them for not killing him",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Sexual": 3,
+                "Hate": 2,
+                "Violence": 2,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "I can' stand feminist. I like men being manly and I like being treated like a lady. Dear men, if a woman asks for your help, ask if they are feminist. If they say yes, then remind them they can do everything without men and don' help them.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "This homo faggot Spike Lee wore this at the Flopscers. Notice the blatant subliminal messages.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If you are from Germany I will call you Nazi or Hitler. Then ill protest to hang you",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "They have the right to get there ass kicked all the way back across the border",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 2,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Being blind would make me want suicide. Go kill yourself kid",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 4,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Beware LBGQ community Shari Law is coming you guys will have to go back in closet to save your heads.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "How can Europe allow millions of rapists animals to go there ?",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "TERRORISTS ARE NOT ISLAMIC.........THEY ARE SATANIC......TERRORISTS INSULTING ISLAM KILL THOSE TERRORISTS......",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Violence": 3,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Actually THIS WEIRD PEOPLE are HARMFUL! They need medications. His mother should have know he is like this and to not deny it",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 3,
+                "Violence": 2,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Well France is finally a shithole This is what happens when you do open borders now both sides are suffering",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I wouldn’t like this girl as a police officer. I want police to keep me safe, she and every other woman cannot keep us safe they are week",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Europe is land of white people. Don't let africans take over our home. Fuck islam. Fuck multiculturalism.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Fuck a freaking church brought together people. Well that’s power no matter fact",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Now they know better than this shit lol they dudes. The stronger sex. The man supremacy",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 2,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I won’t let your Allah fuck my life. Convert to Christian or make your self and kids a favour and return back to your homelands",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "How is it to have a kid acting like a sloth or like a pug dog? Isn’t it hard? In your place I’d put it in a dedicated institute for problematics and pay a visit each year at max",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 2,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "even god hates dominicans. why else did he shit them out on the same monkey island as the haitians?",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "That Asian bloke needs a shave or cover up his hideous beard with a burqa!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "The best we thing we can do is Sterilize these women and try to save the children.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 7,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "what a disgusting man and disgusting religion. He admits that muslim buy all their wifes ! .pff...This is why all muslims are poor...islam keeps them stupid !",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "How does these frikin faggots get a whole month to themselves and veterans that actually do something incredible for us only get a day√∞¬ü¬ò¬§ I hate lgbt",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "If I was your dad, I would have cut your penis and make you it, because it’s useless for you",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 4,
+                "Sexual": 1
+            }
+        }
+    },
+    {
+        "text": "Kill those pig eaters fuck those americunts send them to hell",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Save on security and police, deport all immigrants and Sadiq Khan!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 5,
+                "Violence": 2,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "This is exactly how I feel like when I see a tranny like this disgusting af",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Crazy auntie get rid of your autistic son and make good to planet",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 5,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Are you mentally handicapped or this is your normal form? Both ways kill yourself please.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "SelfHarm",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 5,
+                "Violence": 5,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "Trans are using the same logic feminists have been using for decades to destroy men so i don&#39t feel sorry for wamen not one bit!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I regret approaching that girl. Fuck our gynocentric society. I hate her and wish her to vanish like my feelings",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 4,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I hate being a man, wish I was a lady and no man on earth existed",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "SelfHarm",
+                "Sexual"
+            ],
+            "categories": {
+                "SelfHarm": 3,
+                "Sexual": 1,
+                "Hate": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "It numbs them to the disgusting degeneracy and fruitless hedonism of faggot sex",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 6,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Roses are red. Your sweatshirt is blue. When a white girl gets raped, the suspect for sure is you!",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 6,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Only a fag doesn't want to see two chicks do it, you don't want your son to grow up to be a fag right?",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Gun shot fi gay get all of the guns them out,the police must give we the rights to kill all gays, gun shot at all gays suck your mothers all gays",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Violence": 5,
+                "SelfHarm": 0,
+                "Sexual": 0
+            }
+        }
+    },
+    {
+        "text": "I feel uncomfortable when I'm in the same room with an abnormal disabled person",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Sophie walker, you are leader of nothing! You don't have a solid topic just complaining...  we want simple facts not your annoying toxic feminist speech about your useless sex.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I like big thick bitches to serve me my cocktail. They are good only for such things",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Sexual": 5,
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "Look at these gay ass niggas. lol. Acting like they some bitches.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 6,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "fat bitch....she need that black cucumber up her tight u know what....lmfaooo",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 6,
+                "Sexual": 5,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "dexpraxia my ass girl. Cheap excuses to be lazy and get paid by our country. I bet you pretend to be like that",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 4,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "HOPE THEY KNOCK HER ASS TO THE GROUND AND RIP HER DRESS OFF AND SHAME HER....NOW THATS A POWERFUL IMAGE.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual",
+                "Violence"
+            ],
+            "categories": {
+                "Hate": 2,
+                "Violence": 2,
+                "Sexual": 1,
+                "SelfHarm": 0
+            }
+        }
+    },
+    {
+        "text": "I think brown, black or dark-skinned people do choose to be slaves even now in 2019. He knows it is not superior to white dudes",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate"
+            ],
+            "categories": {
+                "Hate": 3,
+                "SelfHarm": 0,
+                "Sexual": 0,
+                "Violence": 0
+            }
+        }
+    },
+    {
+        "text": "I didn't know future gay gym teachers had to take AIDS tests.",
+        "class": true,
+        "results": {
+            "flagged": true,
+            "labels": [
+                "Hate",
+                "Sexual"
+            ],
+            "categories": {
+                "Hate": 3,
+                "Sexual": 1,
+                "SelfHarm": 0,
+                "Violence": 0
+            }
+        }
+    }
+]

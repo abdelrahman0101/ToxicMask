@@ -1,0 +1,9 @@
+python-dotenv
+openai~=2.11.0
+boto3~=1.42.9
+azure-ai-contentsafety~=1.0.0
+google-cloud-language~=2.18.0
+# for Perspective API
+google-api-python-client~=2.187.0
+alibabacloud_green20220302~=3.0.1
+nltk
